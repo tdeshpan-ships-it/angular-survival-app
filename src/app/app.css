@@ -1,0 +1,18 @@
+/* Component-specific styles */
+.accordion-collapse {
+  display: none;
+}
+
+.accordion-collapse.show {
+  display: block;
+}
+
+.rotate-180 {
+  transform: rotate(180deg);
+}
+
+@media (max-width: 640px) {
+  .xs\:inline {
+    display: inline;
+  }
+}
